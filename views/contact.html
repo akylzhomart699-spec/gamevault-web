@@ -18,6 +18,21 @@
 
   <main class="container">
     <h1>Contact the team</h1>
+
+    <form action="/contact" method="POST" class="form">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Your message"></textarea>
+
+      <button type="submit" class="button">Send message</button>
+    </form>
+
+    <h2>Our contacts</h2>
     <div class="cards">
       <div class="card">
         <h3>Jomart Akylbek</h3>

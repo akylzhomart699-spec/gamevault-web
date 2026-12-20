@@ -20,6 +20,10 @@
     <section class="hero">
       <h1>Find your next favourite game</h1>
       <p>GameVault is a video game catalog where you can search games by genre, read reviews from other players, rate games and keep your own "want to play" list.</p>
+      <form action="/search" method="GET" class="search">
+        <input type="text" name="q" placeholder="Search for a game...">
+        <button type="submit" class="button">Search</button>
+      </form>
     </section>
 
     <section>
@@ -27,25 +31,25 @@
       <div class="cards">
         <div class="card">
           <span class="genre">RPG</span>
-          <h3>The Witcher 3: Wild Hunt</h3>
+          <h3><a href="/item/1">The Witcher 3: Wild Hunt</a></h3>
           <p>Open-world RPG about a monster hunter searching for his adopted daughter.</p>
           <span class="rating">★ 4.9</span>
         </div>
         <div class="card">
           <span class="genre">Action</span>
-          <h3>God of War</h3>
+          <h3><a href="/item/2">God of War</a></h3>
           <p>Kratos and his son Atreus travel through the world of Norse mythology.</p>
           <span class="rating">★ 4.8</span>
         </div>
         <div class="card">
           <span class="genre">Sandbox</span>
-          <h3>Minecraft</h3>
+          <h3><a href="/item/3">Minecraft</a></h3>
           <p>Build, explore and survive in an endless world made of blocks.</p>
           <span class="rating">★ 4.7</span>
         </div>
         <div class="card">
           <span class="genre">Shooter</span>
-          <h3>Counter-Strike 2</h3>
+          <h3><a href="/item/4">Counter-Strike 2</a></h3>
           <p>Competitive team-based tactical shooter.</p>
           <span class="rating">★ 4.5</span>
         </div>

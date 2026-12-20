@@ -20,7 +20,7 @@ function sendFile(res, filePath, contentType, statusCode = 200) {
       return;
     }
     res.writeHead(statusCode, { 'Content-Type': contentType });
-    res.end(data);
+    res.end(data);////
   });
 }
 

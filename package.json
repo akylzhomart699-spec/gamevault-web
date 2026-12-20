@@ -1,11 +1,14 @@
 {
   "name": "gamevault",
-  "version": "1.0.0",
-  "description": "GameVault: a video game catalog with reviews and ratings (Node.js core modules, no frameworks)",
-  "main": "server.js",
+  "version": "2.0.0",
+  "description": "GameVault: a video game catalog with reviews and ratings (Node.js + Express)",
+  "main": "app.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node app.js"
   },
-  "keywords": ["nodejs", "http", "games", "catalog"],
-  "license": "ISC"
+  "keywords": ["nodejs", "express", "games", "catalog"],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
 }
