@@ -1,14 +1,21 @@
 {
   "name": "gamevault",
-  "version": "2.0.0",
-  "description": "GameVault: a video game catalog with reviews and ratings (Node.js + Express)",
+  "version": "3.0.0",
+  "description": "GameVault: a video game catalog with a JSON API (Node.js + Express + PostgreSQL)",
   "main": "app.js",
   "scripts": {
     "start": "node app.js"
   },
-  "keywords": ["nodejs", "express", "games", "catalog"],
+  "keywords": [
+    "nodejs",
+    "express",
+    "games",
+    "catalog"
+  ],
   "license": "ISC",
   "dependencies": {
-    "express": "^5.1.0"
+    "dotenv": "^18.0.10",
+    "express": "^5.1.0",
+    "pg": "^8.23.1"
   }
 }
